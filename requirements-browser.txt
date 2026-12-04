@@ -1,0 +1,2 @@
+# 可选：浏览器模式（FETCH_MODE=browser），使用电脑上已安装的 Chrome / Edge，无需另外下载浏览器
+playwright==1.65.3
